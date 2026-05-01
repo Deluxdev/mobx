@@ -5,11 +5,9 @@ import '../constants/app_data.dart';
 import '../models/product_model.dart';
 import '../store/flash_deal_store.dart';
 import '../store/cart_store.dart';
-import 'nav.dart';
 import 'shared.dart';
 
 final flashDealStore = FlashDealStore();
-final cartStore = CartStore();
 
 class UnifiedProductGrid extends StatelessWidget {
   const UnifiedProductGrid({super.key});

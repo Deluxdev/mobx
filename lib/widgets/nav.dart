@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_mobx/flutter_mobx.dart';
 import '../store/cart_store.dart';
 
-final cartStore = CartStore();
-
 class BottomBar extends StatelessWidget {
   const BottomBar({super.key});
 
