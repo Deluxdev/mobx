@@ -454,7 +454,7 @@ class ProductGridCard extends StatelessWidget {
                 ),
                 const SizedBox(height: 4),
                 PriceText(
-                  integer: product.integer,
+                  integer: product.price,
                   decimal: product.decimal,
                   integerSize: 18,
                 ),
